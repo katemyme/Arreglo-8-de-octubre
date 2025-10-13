@@ -32,6 +32,8 @@ namespace Corte_2
         {
             vector.Agregar(int.Parse(tbNotas.Text));
             lblmsn.Text = vector.show();
+            tbNotas.Clear();
+            tbNotas.Focus();
         }
     }
 }

@@ -43,7 +43,7 @@ namespace Corte_2
             }
             for (int i = 0; i < 3; i++)
             {
-                datos = datos + notas[i] + "|";
+                datos = datos + notas[i] + "  |  ";
             }
 
             return datos;
